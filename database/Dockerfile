@@ -5,7 +5,7 @@
 #   polycost-backup / polycost-restore  (override the entrypoint)
 # Build from the repository root:
 #   docker build -f database/Dockerfile -t polycost-migrations .
-FROM alpine:3.24
+FROM alpine:3.25
 
 # psql only; no server. sha256sum comes from busybox. `apk upgrade` picks up
 # security fixes released after the base image (audit H-13).
